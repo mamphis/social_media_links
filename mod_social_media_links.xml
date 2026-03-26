@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>MOD_SML_NAME</name>
+    <version>1.0.3</version>
+    <author>mamphis</author>
+    <creationDate>2026-03-26</creationDate>
+    <description>MOD_SML_DESC</description>
+    <namespace path="src">Mamphis\Module\SML</namespace>
+    <files>
+        <folder module="mod_social_media_links">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+    </files>
+    <media destination="mod_social_media_links" folder="media">
+        <folder>css</folder>
+        <filename>joomla.asset.json</filename>
+    </media>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="instagram"
+                    type="URL"
+                    label="MOD_SML_LINKS_LABEL_INSTAGRAM"
+                />
+                <field
+                    name="facebook"
+                    type="URL"
+                    label="MOD_SML_LINKS_LABEL_FACEBOOK"
+                />
+                <field
+                    name="twitter"
+                    type="URL"
+                    label="MOD_SML_LINKS_LABEL_TWITTER"
+                />
+                <field
+                    name="linkedin"
+                    type="URL"
+                    label="MOD_SML_LINKS_LABEL_LINKEDIN"
+                />
+                <field
+                    name="youtube"
+                    type="URL"
+                    label="MOD_SML_LINKS_LABEL_YOUTUBE"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

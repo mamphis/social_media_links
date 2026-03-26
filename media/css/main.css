@@ -1,0 +1,15 @@
+.sml-links {
+    display: flex;
+    gap: 10px;
+}
+
+.sml-link a {
+    display: inline-block;
+    width: 48px;
+    height: 48px;
+}
+
+.sml-link a svg {
+    width: 100%;
+    height: 100%;
+}

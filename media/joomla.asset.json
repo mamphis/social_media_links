@@ -1,0 +1,13 @@
+{
+    "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+    "name": "mod_social_media_links",
+    "version": "1.0.0",
+    "description": "Web assets for the Social Media Links module.",
+    "assets": [
+        {
+            "name": "sml_main",
+            "type": "style",
+            "uri": "mod_social_media_links/main.css"
+        }
+    ]
+}
